@@ -1,0 +1,8 @@
+dash
+pandas
+psycopg2-binary
+plotly
+geopandas
+SQLAlchemy
+requests
+wmi
